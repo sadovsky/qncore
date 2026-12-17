@@ -1,0 +1,6 @@
+*.so
+*.so.new
+/qn/qncore_test
+__pycache__/
+*.nes
+*.pads
