@@ -72,6 +72,9 @@ RTX 5070 12 GB:
 | 32,768 | 738,944 |
 | 65,536 | 907,490 |
 
+The machine was shared with other work, so these are rough. A later run with
+the GPU free gave 204,677 for 1,024 consoles; the rest were not measured again.
+
 ## License and credits
 
 GNU General Public License, version 2: see `LICENSE`.
